@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Backend+Developer;Data+Science+Student;Machine+Learning+Engineer;Cloud+%26+MCP+Explorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Backend;Data+Science+Student;Machine+Learning;Cloud+%26+MCP" alt="Typing SVG" />
 </h1>
 
 <h2 align="center">Andres Felipe Caro Medina 👋</h2>
