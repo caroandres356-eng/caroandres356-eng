@@ -5,11 +5,11 @@
 <h2 align="center">Andres Felipe Caro Medina 👋</h2>
 
 <p align="center">
-  <b>Backend Developer · Data Science Student · Machine Learning · Cloud & MCP</b>
+  <b>Backend · Data Science Student · Machine Learning · Cloud & MCP</b>
 </p>
 
 <p align="center">
-  <i>Construyo sistemas backend escalables, soluciones basadas en datos y aplicaciones potenciadas por IA.</i>
+  <i> Sistemas escalables, soluciones basadas en datos y aplicaciones potenciadas por IA.</i>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## 🚀 Sobre Mí
 
-Soy **Desarrollador Backend** y **estudiante de Ciencia de Datos** en la **Pontificia Universidad Javeriana** (6to semestre), enfocado en construir sistemas backend escalables, soluciones impulsadas por datos y aplicaciones con inteligencia artificial.
+Soy **estudiante de Ciencia de Datos** en la **Pontificia Universidad Javeriana** (6to semestre), enfocado en construir sistemas  escalables, soluciones impulsadas por datos e integración a sistemas impulsados con inteligencia artificial.
 
 Mi experiencia abarca **desarrollo de APIs REST, machine learning, procesamiento distribuido de datos, bases de datos vectoriales, pipelines RAG, gobierno de datos, computación en la nube e integración de servidores MCP**.
 
