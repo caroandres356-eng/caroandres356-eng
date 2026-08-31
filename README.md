@@ -3,7 +3,7 @@ h1 align="center">
 </h1>
 <h2 align="center">Andres Felipe Caro Medina 👋</h2>
 <p align="center">
-  <b>Backend Developer · Data Science Student · Machine Learning · Cloud & MCP</b>
+  <b>Backend  · Data Science Student · Machine Learning · Cloud & MCP</b>
 </p>
 <p align="center">
   <i>Construyo sistemas backend escalables, soluciones basadas en datos y aplicaciones potenciadas por IA.</i>
