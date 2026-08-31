@@ -16,7 +16,7 @@
   <a href="mailto:caro.andres@javeriana.edu.co">
     <img src="https://img.shields.io/badge/Email-caro.andres@javeriana.edu.co-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="[https://www.linkedin.com/in/andres-felipe-caro-medina/](https://www.linkedin.com/in/andres-felipe-caro-medina-605442359/)">
+  <a href="https://www.linkedin.com/in/andres-felipe-caro-medina-605442359/">
     <img src="https://img.shields.io/badge/LinkedIn-Andres_Caro-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <img src="https://img.shields.io/badge/Location-Bogot%C3%A1,_Colombia-FF5722?style=for-the-badge&logo=google-maps&logoColor=white">
