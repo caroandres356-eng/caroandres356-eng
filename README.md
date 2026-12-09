@@ -35,6 +35,8 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
  
 - 🎓 Ciencia de Datos — Pontificia Universidad Javeriana (2022 – Presente)
 - ☁️ Explorando Google Cloud Platform y arquitecturas nativas en la nube
+- 🌐 Me interesa todo el tema de **redes e infraestructura de IA**: conectividad, redes de clústeres, nube privada y despliegue de modelos a escala
+- 📘 Preparando la certificación **Cisco CCNA** (en proceso)
 - 🤖 Interesado en LLMs, RAG, MCP, banca agéntica y flujos de trabajo potenciados por IA
 - ⚙️ Experiencia en sistemas distribuidos y procesamiento de alto rendimiento
 - 🏆 2do Puesto — DATAJAM 2026, competencia nacional de análisis de datos
@@ -79,6 +81,12 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
 ![Vector DB](https://img.shields.io/badge/Vector_DB-0A9396?style=for-the-badge)
 ![OAuth 2.1](https://img.shields.io/badge/OAuth_2.1_+_PKCE-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+ 
+**Redes & Infraestructura**
+ 
+![Cisco CCNA](https://img.shields.io/badge/CCNA-En_proceso-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Networking](https://img.shields.io/badge/Redes-Networking-0A9396?style=for-the-badge)
+![AI Infrastructure](https://img.shields.io/badge/AI_Infrastructure-8A2BE2?style=for-the-badge)
  
 **Cloud & DevOps**
  
@@ -230,18 +238,18 @@ El principal desafío fue diseñar un sistema agéntico que interactúe con serv
  
 ```mermaid
 flowchart LR
-    U[👤 Freelancer] --> T[Telegram Bot]
-    U --> D[Dashboard Streamlit]
-    T --> A[🧠 Agente IA]
+    U["👤 Freelancer"] --> T["Telegram Bot"]
+    U --> D["Dashboard Streamlit"]
+    T --> A["🧠 Agente IA"]
+    A --> H["Herramientas propias"]
+    H --> E["⚙️ Motor determinista"]
     D --> E
-    A --> H[Herramientas propias]
-    H --> E[⚙️ Motor determinista]
-    A --> M[MCP Server · Belo]
-    M -.OAuth 2.1 + PKCE.-> B[(Belo)]
-    E --> V{Validación + Aprobación humana}
+    A --> M["MCP Server · Belo"]
+    M -. "OAuth 2.1 + PKCE" .-> B[("Belo")]
+    E --> V{"Validación + Aprobación humana"}
     V --> M
-    E --> S[(Cloud SQL)]
-    C[Cloud Scheduler] --> E
+    E --> S[("Cloud SQL")]
+    C["Cloud Scheduler"] --> E
 ```
  
 **4. Infraestructura y despliegue (GCP)**
@@ -283,17 +291,20 @@ Diseño y despliegue de una arquitectura de procesamiento distribuido, **orquest
  
 ```mermaid
 flowchart TD
-    DS[(Data Sources)] --> M[Master Node<br/>Coordinación de tareas]
-    subgraph K8s [☸️ Clúster Kubernetes]
-        M --> W1[Worker 1]
-        M --> W2[Worker 2]
-        M --> W3[Worker ...]
-        M --> W6[Worker 6]
+    DS[("Data Sources")] --> M["Master Node<br/>Coordinación de tareas"]
+    subgraph K8s ["☸️ Clúster Kubernetes"]
+        M --> W1["Worker 1"]
+        M --> W2["Worker 2"]
+        M --> W3["Worker ..."]
+        M --> W6["Worker 6"]
     end
-    W1 & W2 & W3 & W6 --> EMB[Embeddings]
-    EMB --> VDB[(Vector Database)]
-    VDB --> RAG[Pipeline RAG]
-    RAG --> LLM[🤖 LLM]
+    W1 --> EMB["Embeddings"]
+    W2 --> EMB
+    W3 --> EMB
+    W6 --> EMB
+    EMB --> VDB[("Vector Database")]
+    VDB --> RAG["Pipeline RAG"]
+    RAG --> LLM["🤖 LLM"]
 ```
  
 ---
@@ -336,6 +347,17 @@ Interesado en construir y desplegar sistemas backend y de datos con tecnologías
  
 ---
  
+## 🌐 Redes e Infraestructura de IA
+ 
+Me interesa entender cómo se **conecta, escala y opera** la infraestructura que hay detrás de la IA, no solo los modelos.
+ 
+- 📘 **CCNA (en proceso):** fundamentos de redes, enrutamiento, switching, direccionamiento IP, seguridad y automatización.
+- 🧠 Infraestructura para entrenar y servir modelos: clústeres, orquestación y nube privada.
+- 🔀 AI Gateways y arquitecturas multi-tenant.
+- 📊 Observabilidad y monitoreo con Prometheus y Grafana.
+ 
+---
+ 
 ## 🔌 Model Context Protocol
  
 Uso el **Model Context Protocol (MCP)** para conectar modelos de IA con herramientas, servicios y fuentes de datos externas. En **Smart Lukas** integré un servidor MCP de Belo con OAuth 2.1 + PKCE.
@@ -369,6 +391,7 @@ Desarrollo de **Smart Lukas**, copiloto financiero agéntico para el reto de ban
 | Build a Secure Google Cloud Network | Google | Jul 2026 |
 | Implement Load Balancing on Compute Engine | Google | Jun 2026 |
 | Introduction to Model Context Protocol | Anthropic | Jun 2026 |
+| **CCNA** (Cisco Certified Network Associate) | Cisco | 🔄 En proceso |
  
 ---
  
