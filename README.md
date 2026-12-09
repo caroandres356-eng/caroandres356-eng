@@ -39,7 +39,7 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
 - 📘 Preparando la certificación **Cisco CCNA** (en proceso)
 - 🤖 Interesado en LLMs, RAG, MCP, banca agéntica y flujos de trabajo potenciados por IA
 - ⚙️ Experiencia en sistemas distribuidos y procesamiento de alto rendimiento
-- 🏆 2do Puesto — DATAJAM 2026, competencia nacional de análisis de datos
+- 🏆 2do Puesto — DATAJAM 2026, competencia de la alcaldía para procesamiento de datos
 - 🌎 Idiomas: Español (Nativo) · Inglés (Profesional)
  
 ---
