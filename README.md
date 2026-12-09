@@ -9,7 +9,7 @@
 </p>
  
 <p align="center">
-  <i>Construyo sistemas backend escalables, soluciones basadas en datos y aplicaciones potenciadas por IA.</i>
+  <i>Esquematizo, evaluo y despliego soluciones basadas en datos y aplicaciones potenciadas por IA.</i>
 </p>
  
 <p align="center">
@@ -27,7 +27,7 @@
  
 ## 🚀 Sobre Mí
  
-Soy Desarrollador Backend y estudiante de Ciencia de Datos en la **Pontificia Universidad Javeriana (7mo semestre)**, enfocado en construir sistemas backend escalables, soluciones impulsadas por datos y aplicaciones con inteligencia artificial.
+Interesado en el desarrollo Backend, redes e infraestructura de IA, estudiante de Ciencia de Datos en la **Pontificia Universidad Javeriana (7mo semestre)**, enfocado en construir sistemas  escalables, soluciones impulsadas por datos y aplicaciones con inteligencia artificial.
  
 Mi experiencia abarca desarrollo de APIs REST, machine learning, procesamiento distribuido de datos, bases de datos vectoriales, pipelines RAG, **agentes de IA**, gobierno de datos, computación en la nube, **orquestación con Kubernetes** e integración de servidores MCP.
  
@@ -108,9 +108,9 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
 ## 💼 Experiencia
  
 <details open>
-<summary><b>Científico de Datos</b> · ServiceLabAI · 2026 – Presente</summary>
+<summary><b>AI & Data Scientist</b> · Servicelab AI · Nov 2026 – Presente</summary>
  
-*ServiceLabAI — empleo actual*
+*Servicelab AI · Jornada completa · Bogotá, Colombia · Híbrido*
  
 - Apoyo en el diseño y desarrollo de **soluciones multinivel** basadas en IA.
 - Trabajo con **AI Gateways** para el enrutamiento, control y gestión del acceso a modelos de lenguaje.
@@ -127,19 +127,9 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
 </details>
  
 <details>
-<summary><b>Científico de Datos — Desarrollo de Modelos y Soluciones de Software</b> · SIIC · 2026 – Presente</summary>
- 
-*Sociedad Internacional de Investigación Científica (SIIC)*
- 
-- Desarrolla modelos de datos y pipelines analíticos para dar visibilidad operativa y estratégica a la fundación y al personal médico colaborador.
-- Diseña e implementa soluciones de software que integran análisis de datos con herramientas de gestión para el sector salud.
-- Trabaja con equipos médicos e investigadores para transformar datos clínicos y administrativos en insights accionables.
-- Contribuye a proyectos de investigación científica aplicada en salud, innovación y desarrollo comunitario.
- 
-</details>
- 
-<details>
 <summary><b>Monitor Administrativo — Integración y Gobierno de Datos</b> · Dirección de Egresados, PUJ · Jul 2026 – Presente</summary>
+ 
+*Pontificia Universidad Javeriana · Jornada parcial · Bogotá, Colombia · Híbrido*
  
 - Consolida e integra registros de egresados de múltiples fuentes institucionales en datasets unificados.
 - Diseña y ejecuta pipelines de limpieza de datos con Python y pandas.
@@ -149,7 +139,9 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
 </details>
  
 <details>
-<summary><b>Monitor Académico — Estructuras de Datos y Algoritmos</b> · PUJ · Jul 2026 – Presente</summary>
+<summary><b>Monitor Académico — Estructuras de Datos y Algoritmos</b> · PUJ · Jun 2026 – Presente</summary>
+ 
+*Pontificia Universidad Javeriana · Jornada parcial · Bogotá, Colombia*
  
 - Apoya a estudiantes en conceptos fundamentales de estructuras de datos y algoritmos.
 - Explica complejidad algorítmica, estrategias de implementación y resolución de problemas.
@@ -167,6 +159,18 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
 </details>
  
 <details>
+<summary><b>Científico de Datos — Desarrollo de Modelos y Soluciones de Software</b> · SIIC · Jul 2026 – Nov 2026</summary>
+ 
+*Sociedad Internacional de Investigación Científica (SIIC) · Jornada parcial · Santa Marta, Colombia · Híbrido*
+ 
+- Desarrolló modelos de datos y pipelines analíticos para dar visibilidad operativa y estratégica a la fundación y al personal médico colaborador.
+- Diseñó e implementó soluciones de software que integran análisis de datos con herramientas de gestión para el sector salud.
+- Trabajó con equipos médicos e investigadores para transformar datos clínicos y administrativos en insights accionables que apoyan la toma de decisiones.
+- Contribuyó a proyectos de investigación científica aplicada en salud, innovación y desarrollo comunitario.
+ 
+</details>
+ 
+<details>
 <summary><b>Representante de Servicio al Cliente</b> · Concentrix · 2025 – 2026</summary>
  
 - Brindó soporte de alta calidad en un entorno de alto volumen.
@@ -175,7 +179,9 @@ Me apasiona la intersección entre ingeniería de backend, datos, IA y arquitect
 </details>
  
 <details>
-<summary><b>Agente de Prevención de Fraude</b> · Foundever · 2023 – 2024</summary>
+<summary><b>Agente de Prevención de Fraude</b> · Foundever · Ene 2023 – Ene 2024</summary>
+ 
+*Jornada completa · Bogotá, Colombia*
  
 - Monitoreó y analizó transacciones en tiempo real para detectar y prevenir actividad fraudulenta.
 - Investigó casos sospechosos junto a equipos de cumplimiento.
